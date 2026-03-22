@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual Environment
+venv/
+.env
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated Resumes
+output/resumes/*.pdf
+output/resumes/*.html
+output/cover_letters/
+
+# FAISS Index (large binary)
+data/faiss_index/
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Secrets
+config/.env
+
+# Temp
+/tmp/
+*.tmp
+
+# Streamlit
+.streamlit/
+
+# Gemini
+.gemini/
+*.db-wal
+*.db-shm
+data/*.db

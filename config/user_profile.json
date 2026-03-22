@@ -1,0 +1,133 @@
+{
+    "name": "Your Full Name",
+    "email": "your.email@example.com",
+    "phone": "+91-XXXXXXXXXX",
+    "linkedin": "https://linkedin.com/in/your-profile",
+    "github": "https://github.com/your-username",
+    "portfolio": "https://your-portfolio.com",
+    "location": "City, Country",
+    "summary": "AI/ML Engineering student with hands-on experience in deep learning, NLP, and computer vision. Passionate about building production-grade AI systems.",
+
+    "skills": {
+        "programming": ["Python", "JavaScript", "SQL", "C++"],
+        "ai_ml": ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "Reinforcement Learning"],
+        "frameworks": ["TensorFlow", "PyTorch", "scikit-learn", "Keras", "Hugging Face Transformers"],
+        "data": ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly"],
+        "cloud_devops": ["AWS", "GCP", "Docker", "Git", "CI/CD"],
+        "databases": ["PostgreSQL", "MongoDB", "Redis", "FAISS"],
+        "web": ["FastAPI", "Flask", "Streamlit", "React"],
+        "tools": ["Jupyter", "VS Code", "Linux", "Postman"]
+    },
+
+    "experience": [
+        {
+            "title": "AI/ML Intern",
+            "company": "Company Name",
+            "location": "City, Country",
+            "start_date": "2025-06",
+            "end_date": "2025-12",
+            "bullets": [
+                "Developed an object detection system using YOLOv8 achieving 94% mAP on custom dataset",
+                "Built end-to-end ML pipeline processing 10K+ images daily with automated retraining",
+                "Reduced inference latency by 40% through model optimization and TensorRT deployment"
+            ]
+        }
+    ],
+
+    "projects": [
+        {
+            "name": "Intelligent Wild Animal Detection & Alert System",
+            "tech": ["YOLOv8", "Python", "Twilio API", "Streamlit"],
+            "description": "Real-time wildlife detection system with adaptive risk alerts via SMS/WhatsApp",
+            "bullets": [
+                "Built real-time animal detection pipeline processing video at 30 FPS using YOLOv8",
+                "Implemented adaptive risk scoring with species-specific deterrent sounds",
+                "Integrated Twilio for automated SMS/WhatsApp alerts to forest rangers"
+            ],
+            "github_link": "https://github.com/your-username/wildlife-detection",
+            "keywords": ["Computer Vision", "Object Detection", "Real-time", "Alert System"]
+        },
+        {
+            "name": "Legal Document RAG Q&A System",
+            "tech": ["LangChain", "FAISS", "Streamlit", "HuggingFace"],
+            "description": "AI-powered legal document analysis with retrieval-augmented generation",
+            "bullets": [
+                "Developed RAG pipeline achieving 88% accuracy on legal question answering benchmarks",
+                "Built vector store with FAISS indexing 500+ legal documents for instant retrieval",
+                "Implemented multi-language support with document translation capabilities"
+            ],
+            "github_link": "https://github.com/your-username/legal-rag",
+            "keywords": ["NLP", "RAG", "LLM", "Vector Database"]
+        },
+        {
+            "name": "AI Job Automation System",
+            "tech": ["FastAPI", "Playwright", "Sentence Transformers", "FAISS", "Streamlit"],
+            "description": "AI-driven ATS resume optimizer with semantic job matching and auto-apply",
+            "bullets": [
+                "Built semantic skill matching engine using Sentence Transformers with 90%+ accuracy",
+                "Automated job scraping from 3+ portals collecting 100+ jobs daily",
+                "Developed ATS resume generator with dynamic keyword optimization scoring 85%+ ATS"
+            ],
+            "github_link": "https://github.com/your-username/ai-job-automation",
+            "keywords": ["NLP", "Automation", "Semantic Search", "AI", "ATS"]
+        }
+    ],
+
+    "education": [
+        {
+            "degree": "B.Tech in Computer Science (AI & ML)",
+            "institution": "Your University Name",
+            "location": "City, Country",
+            "start_year": 2022,
+            "end_year": 2026,
+            "gpa": "8.5/10",
+            "coursework": [
+                "Machine Learning",
+                "Deep Learning",
+                "Natural Language Processing",
+                "Computer Vision",
+                "Data Structures & Algorithms"
+            ]
+        }
+    ],
+
+    "certifications": [
+        {
+            "name": "Deep Learning Specialization",
+            "issuer": "Coursera (Andrew Ng)",
+            "year": 2025
+        },
+        {
+            "name": "AWS Machine Learning Specialty",
+            "issuer": "Amazon Web Services",
+            "year": 2025
+        }
+    ],
+
+    "target_roles": [
+        "AI Engineer",
+        "Machine Learning Engineer",
+        "Data Scientist",
+        "NLP Engineer",
+        "Computer Vision Engineer",
+        "ML Ops Engineer"
+    ],
+
+    "target_keywords": [
+        "AI Engineer",
+        "Machine Learning",
+        "Data Scientist",
+        "Deep Learning",
+        "NLP",
+        "Python Developer AI",
+        "Computer Vision"
+    ],
+
+    "preferred_locations": [
+        "Bangalore",
+        "Hyderabad",
+        "Mumbai",
+        "Pune",
+        "Remote"
+    ]
+}
