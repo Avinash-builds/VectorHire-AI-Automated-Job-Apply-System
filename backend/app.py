@@ -3,10 +3,12 @@ FastAPI Application — AI Job Automation System Backend
 Provides REST API endpoints for jobs, applications, pipeline control, and stats.
 """
 
+from pathlib import Path
 from contextlib import asynccontextmanager
 from fastapi import FastAPI, Depends, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, HTMLResponse, FileResponse
+from fastapi.staticfiles import StaticFiles
 from sqlalchemy.orm import Session
 from loguru import logger
 
@@ -63,15 +65,13 @@ def get_db():
 
 # ─── Health Check ────────────────────────────────────
 
-@app.get("/", tags=["System"])
+@app.get("/", tags=["System"], response_class=HTMLResponse)
 async def root():
-    """API root — health check."""
-    return {
-        "status": "online",
-        "system": "AI Job Automation System",
-        "version": "1.0.0",
-        "docs": "/docs",
-    }
+    """Serve the web frontend."""
+    index_path = Path(__file__).parent.parent / "static" / "index.html"
+    if index_path.exists():
+        return HTMLResponse(content=index_path.read_text(), status_code=200)
+    return HTMLResponse(content="<h1>VectorHire API</h1><p>Visit <a href='/docs'>/docs</a></p>")
 
 
 @app.get("/health", tags=["System"])
@@ -111,17 +111,25 @@ async def health_check(db: Session = Depends(get_db)):
     }
 
 
+# ─── Static Files ───────────────────────────────────
+
+static_dir = Path(__file__).parent.parent / "static"
+if static_dir.exists():
+    app.mount("/static", StaticFiles(directory=str(static_dir)), name="static")
+
 # ─── Register Routers ───────────────────────────────
 
 from backend.routes.jobs import router as jobs_router
 from backend.routes.applications import router as applications_router
 from backend.routes.pipeline import router as pipeline_router
 from backend.routes.stats import router as stats_router
+from backend.routes.flow import router as flow_router
 
 app.include_router(jobs_router, prefix="/api/jobs", tags=["Jobs"])
 app.include_router(applications_router, prefix="/api/applications", tags=["Applications"])
 app.include_router(pipeline_router, prefix="/api/pipeline", tags=["Pipeline"])
 app.include_router(stats_router, prefix="/api/stats", tags=["Statistics"])
+app.include_router(flow_router, prefix="/api/flow", tags=["Pipeline Flow"])
 
 
 # ─── Error Handlers ─────────────────────────────────

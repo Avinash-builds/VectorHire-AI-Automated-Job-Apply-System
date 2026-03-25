@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VectorHire — AI Job Automation System</title>
+    <meta name="description" content="AI-powered job automation: scrape jobs, analyze JDs, match skills, generate ATS resumes, and auto-apply — all in one pipeline.">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="nav-brand" onclick="navigate('pipeline');return false;">
+            🚀 VectorHire
+        </a>
+        <ul class="nav-links">
+            <li><a href="#" data-page="pipeline" class="active" onclick="navigate('pipeline');return false;">⚡ Pipeline</a></li>
+            <li><a href="#" data-page="dashboard" onclick="navigate('dashboard');return false;">📊 Dashboard</a></li>
+            <li><a href="#" data-page="results" onclick="navigate('results');return false;">📋 Results</a></li>
+            <li><a href="/docs" target="_blank">📖 API Docs</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main App Container -->
+    <main class="main" id="app">
+        <!-- Content rendered by JS -->
+    </main>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>🚀 VectorHire — AI-Automated Job Apply System</p>
+        <p style="margin-top:4px;">Built with FastAPI + Gemini AI + FAISS + Playwright</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/static/js/app.js"></script>
+
+</body>
+</html>
